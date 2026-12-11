@@ -26,12 +26,12 @@
   .copy:hover { background: #f7f9f9; color: #0f1419; }
 </style></head>
 <body><div class="col">
-<header><h1>Thread review</h1><p>π²-Flow · 10 posts · draft v2 · video drafts v1 · weighted chars (URLs = 23)</p></header>
+<header><h1>Thread review</h1><p>π²-Flow · 9 posts · draft v3 · video drafts v2 · weighted chars (URLs = 23)</p></header>
 
 <article class="tw" id="t1">
   <div class="rail"><div class="av">YP</div><div class="line"></div></div>
   <div class="body">
-    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 1/10</span></div>
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 1/9</span></div>
     <div class="txt">π-Flow-style FlowMap distillation has been getting a lot of attention lately (PDD, SMD, PTD).<br><br>We analyze where π-Flow breaks down and how to fix it. In particular, we make 2-step generation stable.<br><br>Project page: <a href="https://enkeejunior1.github.io/pi2-flow/" target="_blank">https://enkeejunior1.github.io/pi2-flow/</a><br>Paper: <a href="https://arxiv.org/abs/2612.15428" target="_blank">https://arxiv.org/abs/2612.15428</a><br><br>🧵 (1/n)</div>
     <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/p0-teaser.mp4?v=dbc86363" poster="posters/p0-teaser.mp4.jpg?v=dbc86363"></video><div class="fname">p0-teaser.mp4</div></div>
     <div class="ft">
@@ -50,7 +50,7 @@ Paper: https://arxiv.org/abs/2612.15428
 <article class="tw" id="t2">
   <div class="rail"><div class="av">YP</div><div class="line"></div></div>
   <div class="body">
-    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 2/10</span></div>
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 2/9</span></div>
     <div class="txt">π-Flow distills a teacher into a few-step student.<br><br>At each step, the student predicts a policy π and integrates it instead of calling the teacher.<br><br>It learns by imitating the teacher along the way: min ‖π(x_τ) − v_φ(x_τ)‖.<br><br>2/n</div>
     <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p2-what-is-pi-flow.mp4?v=c3ca4a66" poster="posters/thread_videos/p2-what-is-pi-flow.mp4.jpg?v=c3ca4a66"></video><div class="fname">thread_videos/p2-what-is-pi-flow.mp4</div></div>
     <div class="ft">
@@ -68,14 +68,14 @@ It learns by imitating the teacher along the way: min ‖π(x_τ) − v_φ(x_τ)
 <article class="tw" id="t3">
   <div class="rail"><div class="av">YP</div><div class="line"></div></div>
   <div class="body">
-    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 3/10</span></div>
-    <div class="txt">However, we found that π-Flow is not effective at 2 NFE.<br><br>π-Flow supervises the student where it lands, and the teacher is reliable only near its own paths.<br><br>3/n</div>
-    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p3-pitfall-teacher-reliability.mp4?v=414e6ee2" poster="posters/thread_videos/p3-pitfall-teacher-reliability.mp4.jpg?v=414e6ee2"></video><div class="fname">thread_videos/p3-pitfall-teacher-reliability.mp4</div></div>
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 3/9</span></div>
+    <div class="txt">However, we found that π-Flow is not effective at 2 NFE.<br><br>π-Flow supervises the student where it lands, and the teacher is reliable only near its own paths. Early in training, the student&#x27;s trajectory is off. If it jumps too far, the teacher&#x27;s supervision becomes unreliable.<br><br>3/n</div>
+    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p3-pitfall-teacher-reliability.mp4?v=c15375e8" poster="posters/thread_videos/p3-pitfall-teacher-reliability.mp4.jpg?v=c15375e8"></video><div class="fname">thread_videos/p3-pitfall-teacher-reliability.mp4</div></div>
     <div class="ft">
-      <span class="cnt ok">161 / 280</span>
+      <span class="cnt ok">280 / 280</span>
       <button class="copy" data-raw="However, we found that π-Flow is not effective at 2 NFE.
 
-π-Flow supervises the student where it lands, and the teacher is reliable only near its own paths.
+π-Flow supervises the student where it lands, and the teacher is reliable only near its own paths. Early in training, the student&#x27;s trajectory is off. If it jumps too far, the teacher&#x27;s supervision becomes unreliable.
 
 3/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
     </div>
@@ -84,7 +84,7 @@ It learns by imitating the teacher along the way: min ‖π(x_τ) − v_φ(x_τ)
 <article class="tw" id="t4">
   <div class="rail"><div class="av">YP</div><div class="line"></div></div>
   <div class="body">
-    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 4/10</span></div>
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 4/9</span></div>
     <div class="txt">This gives us one design principle:<br><br>Train the student only where the teacher is reliable.<br><br>Based on this, we improve 4-NFE training and develop a method that makes 1–2 NFE training stable.<br><br>4/n</div>
     
     <div class="ft">
@@ -102,14 +102,14 @@ Based on this, we improve 4-NFE training and develop a method that makes 1–2 N
 <article class="tw" id="t5">
   <div class="rail"><div class="av">YP</div><div class="line"></div></div>
   <div class="body">
-    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 5/10</span></div>
-    <div class="txt">Stage 1: 4 NFE<br><br>Early in training, the student&#x27;s trajectory is off. If it jumps too far, the teacher&#x27;s supervision becomes unreliable.<br><br>5/n</div>
-    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p5-stage1-long-jump-ood.mp4?v=c40b5bdc" poster="posters/thread_videos/p5-stage1-long-jump-ood.mp4.jpg?v=c40b5bdc"></video><div class="fname">thread_videos/p5-stage1-long-jump-ood.mp4</div></div>
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 5/9</span></div>
+    <div class="txt">Stage 1: 4 NFE<br><br>To keep the student&#x27;s state x_t near the teacher trajectory, we use a curriculum: the student learns short jumps first, before large jumps.<br><br>5/n</div>
+    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p5-stage1-curriculum.mp4?v=2d960e52" poster="posters/thread_videos/p5-stage1-curriculum.mp4.jpg?v=2d960e52"></video><div class="fname">thread_videos/p5-stage1-curriculum.mp4</div></div>
     <div class="ft">
-      <span class="cnt ok">139 / 280</span>
+      <span class="cnt ok">160 / 280</span>
       <button class="copy" data-raw="Stage 1: 4 NFE
 
-Early in training, the student&#x27;s trajectory is off. If it jumps too far, the teacher&#x27;s supervision becomes unreliable.
+To keep the student&#x27;s state x_t near the teacher trajectory, we use a curriculum: the student learns short jumps first, before large jumps.
 
 5/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
     </div>
@@ -118,23 +118,9 @@ Early in training, the student&#x27;s trajectory is off. If it jumps too far, th
 <article class="tw" id="t6">
   <div class="rail"><div class="av">YP</div><div class="line"></div></div>
   <div class="body">
-    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 6/10</span></div>
-    <div class="txt">So we use a curriculum: short jumps first, longer ones later.<br><br>6/n</div>
-    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p6-stage1-curriculum.mp4?v=a1e6c542" poster="posters/thread_videos/p6-stage1-curriculum.mp4.jpg?v=a1e6c542"></video><div class="fname">thread_videos/p6-stage1-curriculum.mp4</div></div>
-    <div class="ft">
-      <span class="cnt ok">66 / 280</span>
-      <button class="copy" data-raw="So we use a curriculum: short jumps first, longer ones later.
-
-6/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
-    </div>
-  </div>
-</article>
-<article class="tw" id="t7">
-  <div class="rail"><div class="av">YP</div><div class="line"></div></div>
-  <div class="body">
-    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 7/10</span></div>
-    <div class="txt">Stage 2: 1–2 NFE<br><br>With fewer steps, π-Flow has to supervise the student at states reached by long jumps.<br><br>To avoid this, inspired by progressive self-distillation, we freeze the 4-NFE trajectories and train a 1–2 step student to imitate them.<br><br>7/n</div>
-    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p7-stage2-distill-4nfe.mp4?v=3712c544" poster="posters/thread_videos/p7-stage2-distill-4nfe.mp4.jpg?v=3712c544"></video><div class="fname">thread_videos/p7-stage2-distill-4nfe.mp4</div></div>
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 6/9</span></div>
+    <div class="txt">Stage 2: 1–2 NFE<br><br>With fewer steps, π-Flow has to supervise the student at states reached by long jumps.<br><br>To avoid this, inspired by progressive self-distillation, we freeze the 4-NFE trajectories and train a 1–2 step student to imitate them.<br><br>6/n</div>
+    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p6-stage2-distill-4nfe.mp4?v=1de1d2ea" poster="posters/thread_videos/p6-stage2-distill-4nfe.mp4.jpg?v=1de1d2ea"></video><div class="fname">thread_videos/p6-stage2-distill-4nfe.mp4</div></div>
     <div class="ft">
       <span class="cnt ok">249 / 280</span>
       <button class="copy" data-raw="Stage 2: 1–2 NFE
@@ -143,6 +129,20 @@ With fewer steps, π-Flow has to supervise the student at states reached by long
 
 To avoid this, inspired by progressive self-distillation, we freeze the 4-NFE trajectories and train a 1–2 step student to imitate them.
 
+6/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
+    </div>
+  </div>
+</article>
+<article class="tw" id="t7">
+  <div class="rail"><div class="av">YP</div><div class="line"></div></div>
+  <div class="body">
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 7/9</span></div>
+    <div class="txt">This lets us train stably not only at 4 NFE but also at 1–2 NFE.<br><br>7/n</div>
+    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p7-gallery.mp4?v=3bd88c75" poster="posters/thread_videos/p7-gallery.mp4.jpg?v=3bd88c75"></video><div class="fname">thread_videos/p7-gallery.mp4</div></div>
+    <div class="ft">
+      <span class="cnt ok">70 / 280</span>
+      <button class="copy" data-raw="This lets us train stably not only at 4 NFE but also at 1–2 NFE.
+
 7/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
     </div>
   </div>
@@ -150,22 +150,8 @@ To avoid this, inspired by progressive self-distillation, we freeze the 4-NFE tr
 <article class="tw" id="t8">
   <div class="rail"><div class="av">YP</div><div class="line"></div></div>
   <div class="body">
-    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 8/10</span></div>
-    <div class="txt">This lets us train stably not only at 4 NFE but also at 2 NFE.<br><br>8/n</div>
-    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p8-gallery-2nfe.mp4?v=82c4f054" poster="posters/thread_videos/p8-gallery-2nfe.mp4.jpg?v=82c4f054"></video><div class="fname">thread_videos/p8-gallery-2nfe.mp4</div></div>
-    <div class="ft">
-      <span class="cnt ok">67 / 280</span>
-      <button class="copy" data-raw="This lets us train stably not only at 4 NFE but also at 2 NFE.
-
-8/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
-    </div>
-  </div>
-</article>
-<article class="tw" id="t9">
-  <div class="rail"><div class="av">YP</div><div class="line"></div></div>
-  <div class="body">
-    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 9/10</span></div>
-    <div class="txt">For more details, see the project page and paper!<br><br>Project page: <a href="https://enkeejunior1.github.io/pi2-flow/" target="_blank">https://enkeejunior1.github.io/pi2-flow/</a><br>Paper: <a href="https://arxiv.org/abs/2612.15428" target="_blank">https://arxiv.org/abs/2612.15428</a><br><br>9/n</div>
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 8/9</span></div>
+    <div class="txt">For more details, see the project page and paper!<br><br>Project page: <a href="https://enkeejunior1.github.io/pi2-flow/" target="_blank">https://enkeejunior1.github.io/pi2-flow/</a><br>Paper: <a href="https://arxiv.org/abs/2612.15428" target="_blank">https://arxiv.org/abs/2612.15428</a><br><br>8/n</div>
     
     <div class="ft">
       <span class="cnt ok">124 / 280</span>
@@ -174,14 +160,14 @@ To avoid this, inspired by progressive self-distillation, we freeze the 4-NFE tr
 Project page: https://enkeejunior1.github.io/pi2-flow/
 Paper: https://arxiv.org/abs/2612.15428
 
-9/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
+8/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
     </div>
   </div>
 </article>
-<article class="tw" id="t10">
+<article class="tw" id="t9">
   <div class="rail"><div class="av">YP</div></div>
   <div class="body">
-    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 10/10</span></div>
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 9/9</span></div>
     <div class="txt">This work was done during my internship at Roblox. Thanks to my fantastic mentor <a class="at" href="https://x.com/guande" target="_blank">@guande</a>, <a class="at" href="https://x.com/xxunhuang" target="_blank">@xxunhuang</a>, and my advisor <a class="at" href="https://x.com/thoma_gu" target="_blank">@thoma_gu</a>!</div>
     
     <div class="ft">
