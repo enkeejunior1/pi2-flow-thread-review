@@ -32,11 +32,11 @@
   <div class="rail"><div class="av">YP</div><div class="line"></div></div>
   <div class="body">
     <div class="hd"><b>Yonghyun Park</b> <span>@handle · 1/9</span></div>
-    <div class="txt">π-Flow-style FlowMap distillation has achieved SoTA in 4-step generation (PDD, SMD, PTD).<br><br>We analyze where π-Flow breaks down and how to fix it. In particular, we make 2-step generation stable.<br><br>Project page: <a href="https://enkeejunior1.github.io/pi2-flow/" target="_blank">https://enkeejunior1.github.io/pi2-flow/</a><br>Paper: <a href="https://arxiv.org/abs/2612.15428" target="_blank">https://arxiv.org/abs/2612.15428</a><br><br>🧵 (1/n)</div>
+    <div class="txt">Recently, π-Flow has shown promising results at 4 steps (PDD, SMD, PTD).<br><br>We analyze where π-Flow breaks down and how to fix it. In particular, we make 2-step generation stable.<br><br>Project page: <a href="https://enkeejunior1.github.io/pi2-flow/" target="_blank">https://enkeejunior1.github.io/pi2-flow/</a><br>Paper: <a href="https://arxiv.org/abs/2612.15428" target="_blank">https://arxiv.org/abs/2612.15428</a><br><br>🧵 (1/n)</div>
     <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/p0-teaser.mp4?v=dbc86363" poster="posters/p0-teaser.mp4.jpg?v=dbc86363"></video><div class="fname">p0-teaser.mp4</div></div>
     <div class="ft">
-      <span class="cnt ok">274 / 280</span>
-      <button class="copy" data-raw="π-Flow-style FlowMap distillation has achieved SoTA in 4-step generation (PDD, SMD, PTD).
+      <span class="cnt ok">257 / 280</span>
+      <button class="copy" data-raw="Recently, π-Flow has shown promising results at 4 steps (PDD, SMD, PTD).
 
 We analyze where π-Flow breaks down and how to fix it. In particular, we make 2-step generation stable.
 
@@ -52,7 +52,7 @@ Paper: https://arxiv.org/abs/2612.15428
   <div class="body">
     <div class="hd"><b>Yonghyun Park</b> <span>@handle · 2/9</span></div>
     <div class="txt">π-Flow distills a teacher into a few-step student.<br><br>At each step, the student predicts a policy π and integrates it instead of calling the teacher.<br><br>It learns by imitating the teacher along the way: min ‖π(x_τ) − v_φ(x_τ)‖.<br><br>2/n</div>
-    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p2-what-is-pi-flow.mp4?v=89b0a685" poster="posters/thread_videos/p2-what-is-pi-flow.mp4.jpg?v=89b0a685"></video><div class="fname">thread_videos/p2-what-is-pi-flow.mp4</div></div>
+    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p2-what-is-pi-flow.mp4?v=2cb85260" poster="posters/thread_videos/p2-what-is-pi-flow.mp4.jpg?v=2cb85260"></video><div class="fname">thread_videos/p2-what-is-pi-flow.mp4</div></div>
     <div class="ft">
       <span class="cnt ok">231 / 280</span>
       <button class="copy" data-raw="π-Flow distills a teacher into a few-step student.
@@ -70,7 +70,7 @@ It learns by imitating the teacher along the way: min ‖π(x_τ) − v_φ(x_τ)
   <div class="body">
     <div class="hd"><b>Yonghyun Park</b> <span>@handle · 3/9</span></div>
     <div class="txt">However, we found that π-Flow is not effective at 2 NFE.<br><br>π-Flow supervises the student where it lands, and the teacher is reliable only near its own paths. Early in training, the student&#x27;s trajectory is off. If it jumps too far, the teacher&#x27;s supervision becomes unreliable.<br><br>3/n</div>
-    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p3-pitfall-teacher-reliability.mp4?v=cd4ef67c" poster="posters/thread_videos/p3-pitfall-teacher-reliability.mp4.jpg?v=cd4ef67c"></video><div class="fname">thread_videos/p3-pitfall-teacher-reliability.mp4</div></div>
+    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p3-pitfall-teacher-reliability.mp4?v=579a97bd" poster="posters/thread_videos/p3-pitfall-teacher-reliability.mp4.jpg?v=579a97bd"></video><div class="fname">thread_videos/p3-pitfall-teacher-reliability.mp4</div></div>
     <div class="ft">
       <span class="cnt ok">280 / 280</span>
       <button class="copy" data-raw="However, we found that π-Flow is not effective at 2 NFE.
@@ -104,7 +104,7 @@ Based on this, we improve 4-NFE training and develop a method that makes 1–2 N
   <div class="body">
     <div class="hd"><b>Yonghyun Park</b> <span>@handle · 5/9</span></div>
     <div class="txt">Stage 1: 4 NFE<br><br>To keep the student&#x27;s state x_t near the teacher trajectory, we use a curriculum: the student learns short jumps first, before large jumps.<br><br>5/n</div>
-    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p5-stage1-curriculum.mp4?v=56c31ebc" poster="posters/thread_videos/p5-stage1-curriculum.mp4.jpg?v=56c31ebc"></video><div class="fname">thread_videos/p5-stage1-curriculum.mp4</div></div>
+    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p5-stage1-curriculum.mp4?v=840ba41b" poster="posters/thread_videos/p5-stage1-curriculum.mp4.jpg?v=840ba41b"></video><div class="fname">thread_videos/p5-stage1-curriculum.mp4</div></div>
     <div class="ft">
       <span class="cnt ok">160 / 280</span>
       <button class="copy" data-raw="Stage 1: 4 NFE
@@ -120,7 +120,7 @@ To keep the student&#x27;s state x_t near the teacher trajectory, we use a curri
   <div class="body">
     <div class="hd"><b>Yonghyun Park</b> <span>@handle · 6/9</span></div>
     <div class="txt">Stage 2: 1–2 NFE<br><br>With fewer steps, π-Flow has to supervise the student at states reached by long jumps.<br><br>To avoid this, inspired by progressive self-distillation, we freeze the 4-NFE trajectories and train a 1–2 step student to imitate them.<br><br>6/n</div>
-    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p6-stage2-distill-4nfe.mp4?v=55fc3539" poster="posters/thread_videos/p6-stage2-distill-4nfe.mp4.jpg?v=55fc3539"></video><div class="fname">thread_videos/p6-stage2-distill-4nfe.mp4</div></div>
+    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/thread_videos/p6-stage2-distill-4nfe.mp4?v=50f77fc9" poster="posters/thread_videos/p6-stage2-distill-4nfe.mp4.jpg?v=50f77fc9"></video><div class="fname">thread_videos/p6-stage2-distill-4nfe.mp4</div></div>
     <div class="ft">
       <span class="cnt ok">249 / 280</span>
       <button class="copy" data-raw="Stage 2: 1–2 NFE
