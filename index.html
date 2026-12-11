@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Thread review: pi2-flow</title>
+<style>
+  body { margin: 0; background: #fff; color: #0f1419; font: 15px/1.4 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .col { max-width: 600px; margin: 0 auto; border-left: 1px solid #eff3f4; border-right: 1px solid #eff3f4; min-height: 100vh; }
+  header { position: sticky; top: 0; z-index: 2; background: rgba(255,255,255,.88); backdrop-filter: blur(8px); padding: 12px 16px; border-bottom: 1px solid #eff3f4; }
+  header h1 { font-size: 20px; margin: 0; } header p { margin: 2px 0 0; color: #536471; font-size: 13px; }
+  .tw { display: flex; gap: 12px; padding: 12px 16px 0; }
+  .rail { display: flex; flex-direction: column; align-items: center; width: 40px; flex: none; }
+  .av { width: 40px; height: 40px; border-radius: 50%; background: #b45309; color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 14px; }
+  .line { flex: 1; width: 2px; background: #cfd9de; margin-top: 4px; }
+  .body { flex: 1; min-width: 0; padding-bottom: 12px; }
+  .hd span { color: #536471; }
+  .txt { margin-top: 2px; white-space: normal; word-wrap: break-word; }
+  .txt a { color: #1d9bf0; text-decoration: none; }
+  .media { margin-top: 12px; border: 1px solid #cfd9de; border-radius: 16px; overflow: hidden; background: #000; }
+  .media video { display: block; width: 100%; }
+  .plan { margin-top: 12px; border: 1.5px dashed #cfd9de; border-radius: 16px; padding: 18px 16px; color: #536471; font-size: 14px; background: #fafafa; }
+  .plan b { display: block; color: #b45309; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 4px; }
+  .fname { background: #f7f9f9; color: #536471; font: 12px ui-monospace, Menlo, monospace; padding: 6px 12px; }
+  .ft { margin-top: 8px; color: #536471; font-size: 13px; display: flex; align-items: center; gap: 12px; }
+  .cnt.over { color: #f4212e; font-weight: 700; }
+  .cnt.ok { color: #00ba7c; }
+  .copy { border: 1px solid #cfd9de; background: #fff; color: #536471; border-radius: 999px; padding: 2px 10px; font-size: 12px; cursor: pointer; }
+  .copy:hover { background: #f7f9f9; color: #0f1419; }
+</style></head>
+<body><div class="col">
+<header><h1>Thread review</h1><p>π²-Flow · 8 posts · draft v1 · weighted chars (URLs = 23)</p></header>
+
+<article class="tw" id="t1">
+  <div class="rail"><div class="av">YP</div><div class="line"></div></div>
+  <div class="body">
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 1/8</span></div>
+    <div class="txt">Can 2-step FlowMap distillation be as good as 4-step?<br><br>We analyze where π-Flow breaks down and fix it. π²-Flow beats flow-map baselines and is competitive with DMD on Qwen-Image and Wan2.1.<br><br>Project page: <a href="https://enkeejunior1.github.io/pi2-flow/" target="_blank">https://enkeejunior1.github.io/pi2-flow/</a><br>Paper: <a href="https://arxiv.org/abs/2612.15428" target="_blank">https://arxiv.org/abs/2612.15428</a><br><br>🧵 (1/n)</div>
+    <div class="media"><video controls loop muted playsinline preload="metadata" src="videos/p0-teaser.mp4?v=dbc86363" poster="posters/p0-teaser.mp4.jpg?v=dbc86363"></video><div class="fname">p0-teaser.mp4</div></div>
+    <div class="ft">
+      <span class="cnt ok">269 / 280</span>
+      <button class="copy" data-raw="Can 2-step FlowMap distillation be as good as 4-step?
+
+We analyze where π-Flow breaks down and fix it. π²-Flow beats flow-map baselines and is competitive with DMD on Qwen-Image and Wan2.1.
+
+Project page: https://enkeejunior1.github.io/pi2-flow/
+Paper: https://arxiv.org/abs/2612.15428
+
+🧵 (1/n)" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
+    </div>
+  </div>
+</article>
+<article class="tw" id="t2">
+  <div class="rail"><div class="av">YP</div><div class="line"></div></div>
+  <div class="body">
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 2/8</span></div>
+    <div class="txt">π-Flow distills a teacher into a few-step student.<br><br>At each step, the student predicts a policy π and integrates it instead of calling the teacher.<br><br>It learns by imitating the teacher along the way: min ‖π(x_τ) − v_φ(x_τ)‖.<br><br>2/n</div>
+    <div class="plan"><b>Video TBD</b>Background: what is π-Flow? (page &quot;Design principle&quot; figure, step 1; reuse the hidden Background scene in scene_pt)</div>
+    <div class="ft">
+      <span class="cnt ok">231 / 280</span>
+      <button class="copy" data-raw="π-Flow distills a teacher into a few-step student.
+
+At each step, the student predicts a policy π and integrates it instead of calling the teacher.
+
+It learns by imitating the teacher along the way: min ‖π(x_τ) − v_φ(x_τ)‖.
+
+2/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
+    </div>
+  </div>
+</article>
+<article class="tw" id="t3">
+  <div class="rail"><div class="av">YP</div><div class="line"></div></div>
+  <div class="body">
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 3/8</span></div>
+    <div class="txt">But we found a pitfall.<br><br>π-Flow supervises the student where it lands, and the teacher is reliable only near its own paths.<br><br>Short jump: the student lands close, and supervision is good.<br>Long jump: x_t goes OOD, and so does the supervision.<br><br>3/n</div>
+    <div class="plan"><b>Video TBD</b>Analysis: teacher reliable only near its own paths; short jump good, long jump OOD (Figure 2 zooms; reuse the hidden Analysis scene)</div>
+    <div class="ft">
+      <span class="cnt ok">245 / 280</span>
+      <button class="copy" data-raw="But we found a pitfall.
+
+π-Flow supervises the student where it lands, and the teacher is reliable only near its own paths.
+
+Short jump: the student lands close, and supervision is good.
+Long jump: x_t goes OOD, and so does the supervision.
+
+3/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
+    </div>
+  </div>
+</article>
+<article class="tw" id="t4">
+  <div class="rail"><div class="av">YP</div><div class="line"></div></div>
+  <div class="body">
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 4/8</span></div>
+    <div class="txt">Stage 1: jump-length curriculum.<br><br>We train a 4-NFE policy with short jumps first and add longer ones over training.<br><br>Even the longest jump then ends where the teacher is still reliable.<br><br>4/n</div>
+    <div class="plan"><b>Video TBD</b>Stage 1: jump-length curriculum (page Stage 1 figure on the vertical trajectory + initialized vs. ours at jump 0.25)</div>
+    <div class="ft">
+      <span class="cnt ok">190 / 280</span>
+      <button class="copy" data-raw="Stage 1: jump-length curriculum.
+
+We train a 4-NFE policy with short jumps first and add longer ones over training.
+
+Even the longest jump then ends where the teacher is still reliable.
+
+4/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
+    </div>
+  </div>
+</article>
+<article class="tw" id="t5">
+  <div class="rail"><div class="av">YP</div><div class="line"></div></div>
+  <div class="body">
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 5/8</span></div>
+    <div class="txt">Stage 2: distill the 4-NFE trajectories.<br><br>A 2-NFE jump is too long to query the teacher safely. So we freeze the 4-NFE model, record its paths for a fixed set of prompts, and train the 2-NFE student to follow them step by step.<br><br>5/n</div>
+    <div class="plan"><b>Video TBD</b>Stage 2: distill the 4-NFE trajectories (page Stage 2 figure, 4 steps)</div>
+    <div class="ft">
+      <span class="cnt ok">232 / 280</span>
+      <button class="copy" data-raw="Stage 2: distill the 4-NFE trajectories.
+
+A 2-NFE jump is too long to query the teacher safely. So we freeze the 4-NFE model, record its paths for a fixed set of prompts, and train the 2-NFE student to follow them step by step.
+
+5/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
+    </div>
+  </div>
+</article>
+<article class="tw" id="t6">
+  <div class="rail"><div class="av">YP</div><div class="line"></div></div>
+  <div class="body">
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 6/8</span></div>
+    <div class="txt">π²-Flow has the best VBench on Wan2.1-1.3B at both 4 and 2 NFE, and ranks first on most quality benchmarks on Qwen-Image at 4, 2, and 1 NFE.<br><br>6/n</div>
+    <div class="plan"><b>Video TBD</b>Results: gallery (Qwen-Image + Wan2.1 samples at 4/2 NFE), optionally numbers</div>
+    <div class="ft">
+      <span class="cnt ok">145 / 280</span>
+      <button class="copy" data-raw="π²-Flow has the best VBench on Wan2.1-1.3B at both 4 and 2 NFE, and ranks first on most quality benchmarks on Qwen-Image at 4, 2, and 1 NFE.
+
+6/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
+    </div>
+  </div>
+</article>
+<article class="tw" id="t7">
+  <div class="rail"><div class="av">YP</div><div class="line"></div></div>
+  <div class="body">
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 7/8</span></div>
+    <div class="txt">Takeaway: in on-policy distillation, every teacher query should land where the teacher is reliable.<br><br>Project page: <a href="https://enkeejunior1.github.io/pi2-flow/" target="_blank">https://enkeejunior1.github.io/pi2-flow/</a><br>Paper: <a href="https://arxiv.org/abs/2612.15428" target="_blank">https://arxiv.org/abs/2612.15428</a><br><br>7/n</div>
+    <div class="plan"><b>Video TBD</b>Takeaway (no video, or a short closing card)</div>
+    <div class="ft">
+      <span class="cnt ok">174 / 280</span>
+      <button class="copy" data-raw="Takeaway: in on-policy distillation, every teacher query should land where the teacher is reliable.
+
+Project page: https://enkeejunior1.github.io/pi2-flow/
+Paper: https://arxiv.org/abs/2612.15428
+
+7/n" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
+    </div>
+  </div>
+</article>
+<article class="tw" id="t8">
+  <div class="rail"><div class="av">YP</div></div>
+  <div class="body">
+    <div class="hd"><b>Yonghyun Park</b> <span>@handle · 8/8</span></div>
+    <div class="txt">This work was done during my internship at Roblox. Huge thanks to my mentors <a class="at" href="https://x.com/guande" target="_blank">@guande</a> and <a class="at" href="https://x.com/xxunhuang" target="_blank">@xxunhuang</a>, and my advisor <a class="at" href="https://x.com/thoma_gu" target="_blank">@thoma_gu</a> for their support 🙏</div>
+    
+    <div class="ft">
+      <span class="cnt ok">146 / 280</span>
+      <button class="copy" data-raw="This work was done during my internship at Roblox. Huge thanks to my mentors @guande and @xxunhuang, and my advisor @thoma_gu for their support 🙏" onclick="navigator.clipboard.writeText(this.dataset.raw);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1200)">Copy</button>
+    </div>
+  </div>
+</article>
+</div></body></html>
